@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hasumi Site</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Noto+Sans+JP:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">Hasumi Site</div>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#search">Search</a></li>
+                <li><a href="#todo">ToDo</a></li>
+                <li><a href="#links">URL</a></li>
+                <li><a href="#diary">Diary</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div id="home" class="hero">
+        <div class="hero-content">
+            <h1>A Site For Myself</h1>
+            <p>Search, ToDo, URL, Diary</p>
+            <a href="#search" class="btn">START DASHBOARD</a>
+        </div>
+    </div>
+
+    <section id="search" class="dark-section">
+        <div class="container fade-in">
+            <h2 class="section-title">EPISODE FINDER</h2>
+            <p class="section-desc">You can find the episode outline</p>
+            
+            <div class="search-container">
+                <div class="search-inputs">
+                    <input type="text" id="showNameInput" placeholder="Title (e.g. Breaking Bad)" class="input-large">
+                    <input type="number" id="seasonInput" placeholder="S" min="1" class="input-small">
+                    <input type="number" id="episodeInput" placeholder="E" min="1" class="input-small">
+                </div>
+                <button id="searchBtn" class="btn full-width">SEARCH EPISODE</button>
+            </div>
+
+            <div id="searchResults" class="results-grid">
+            </div>
+        </div>
+    </section>
+
+    <section id="todo" class="dark-section">
+        <div class="container fade-in">
+            <h2 class="section-title">TASK LIST</h2>
+            
+            <div class="todo-input-area">
+                <input type="text" id="todoInput" placeholder="(e.g. Homework)">
+                <button id="addTodoBtn" class="btn-icon">+</button>
+            </div>
+
+            <ul id="todoList" class="todo-list">
+            </ul>
+        </div>
+    </section>
+
+    <section id="links" class="dark-section">
+        <div class="container fade-in">
+            <h2 class="section-title">URL HOLDER</h2>
+            <p class="section-desc">Save your favorite websites</p>
+            
+            <div class="link-input-area">
+                <input type="text" id="linkNameInput" placeholder="Site Name (e.g. YouTube)" class="input-medium">
+                <input type="url" id="linkUrlInput" placeholder="URL (e.g. https://youtube.com)" class="input-medium">
+                <button id="addLinkBtn" class="btn">SAVE LINK</button>
+            </div>
+
+            <ul id="linkList" class="link-list">
+            </ul>
+        </div>
+    </section>
+
+    <section id="diary" class="dark-section">
+        <div class="container fade-in">
+            <h2 class="section-title">DIARY</h2>
+            
+            <div class="diary-input-area">
+                <textarea id="diaryText" placeholder="Today is ..."></textarea>
+                <button id="saveDiaryBtn" class="btn">SAVE ENTRY</button>
+            </div>
+
+            <div id="diaryEntries" class="diary-entries">
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
